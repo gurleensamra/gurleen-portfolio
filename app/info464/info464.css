@@ -76,3 +76,12 @@
 }
 @media(prefers-reduced-motion:reduce) { .vsd-page .vsd-windowbar { transition:none; } }
 @media print { .vsd-page .vsd-windowbar { box-shadow:none; } .vsd-page .vsd-windowbar > span { text-shadow:none; } }
+
+/* Match the approved main-site serif without changing pixel/monospace labels. */
+.vsd-page h1,.vsd-page h2,.vsd-page h3,.vsd-page .vsd-deck,.vsd-page .vsd-sticker,.vsd-page .vsd-three h4,.vsd-page .vsd-scenarios h4,.vsd-page .vsd-interlude p {
+  font-family:'Cormorant Garamond',serif;
+  font-weight:600;
+}
+.vsd-page h1 { letter-spacing:.015em; }
+.vsd-page h2,.vsd-page h3 { letter-spacing:.005em; }
+.vsd-page .vsd-section:first-child>h2:first-child { font-family:monospace; font-weight:400; letter-spacing:1px; }
