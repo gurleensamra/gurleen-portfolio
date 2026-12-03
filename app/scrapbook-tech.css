@@ -276,3 +276,10 @@
   .portfolio .profile-inner { min-height:260px; padding:28px 22px; }
   .portfolio .mini-bio p { font-size:30px; }
 }
+
+/* Approved Cormorant typography; pixel labels retain VT323. */
+@font-face { font-family:'Cormorant Garamond'; src:url('/fonts/cormorant-garamond.ttf') format('truetype'); font-weight:300 700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Cormorant Garamond'; src:url('/fonts/cormorant-garamond-italic.ttf') format('truetype'); font-weight:300 700; font-style:italic; font-display:swap; }
+.portfolio .cyber-name,.portfolio .brand,.portfolio h1,.portfolio h2,.portfolio h3,.portfolio .mini-bio p,.portfolio .mini-bio em,.portfolio .hero-copy { font-family:'Cormorant Garamond',serif; font-weight:600; }
+.portfolio .cyber-name { letter-spacing:.015em; }
+.portfolio .hand { font-family:'VT323',monospace; font-weight:400; }
