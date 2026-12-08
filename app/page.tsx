@@ -153,7 +153,7 @@ export default function Home() {
               <p className="hand cover-hello">hello, world. i’m</p>
               <h1 className="cyber-name">Gurleen<span aria-hidden="true"><Asterisk /></span></h1>
               <p className="cover-description">Software, design & a little bit of whimsy.</p>
-              <p className="bio-line">Informatics at UW · SWE intern at NVIDIA</p>
+              <p className="bio-line">Informatics at UW · incoming SWE at NVIDIA</p>
               <div className="cover-links"><SiteLink href="#work" className="cta">Open my projects ↗</SiteLink></div>
               <span className="page-number">01 / WELCOME TO MY CORNER OF THE INTERNET</span>
             </div>
@@ -189,7 +189,7 @@ export default function Home() {
               i write code and play mario kart
             </p>
             <p className="bio-line">
-              Informatics at UW · SWE intern at NVIDIA
+              Informatics at UW · incoming SWE at NVIDIA
             </p>
             <SiteLink href="#work" className="cta">
               Explore my work <span>↓</span>
